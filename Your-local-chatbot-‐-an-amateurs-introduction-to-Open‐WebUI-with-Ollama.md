@@ -1,9 +1,3 @@
----
-title: "Your local chatbot - an amateurs introduction to Open-WebUI with Ollama"
-author: Otto Lilja-Lund
-format: html    
----
-
 I've been eyeing to run local llms and finally jumped the gun. But how do you actually do it? I share with you my fumbling steps towards local AI. As someone starting without any advanced knowledge I hope that anyone out there, inexperienced as me, but curious how to start, joins me on my journey towards local AI.
 
 Oh, and I am also learning Linux - with Ubuntu to be more specific. Me learning Linux and local AI are personal steps to break free from big tech, and to understand more of what is going on under the hood of the technology we use everyday.
